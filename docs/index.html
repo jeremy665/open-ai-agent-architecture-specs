@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open AI Agent Architecture Specifications &amp; Guardrail Reference</title>
+  <meta name="description" content="Open MIT-licensed engineering reference for B2B multi-agent topology selection, typed MCP ERP/CRM tool boundaries, golden eval suites, and dedicated private hosting." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 32px 20px; color: #0F1722; background: #F5F6F3; }
+    header { border-bottom: 2px solid #0F1722; padding-bottom: 18px; margin-bottom: 28px; }
+    h1, h2, h3 { letter-spacing: -0.02em; }
+    a { color: #0B5CAD; }
+    table { width: 100%; border-collapse: collapse; background: #FFFFFF; margin: 20px 0; font-size: 15px; }
+    th, td { border: 1px solid #D2D8DE; padding: 10px 12px; text-align: left; }
+    th { background: #EAECEF; }
+    pre { background: #0E161E; color: #EDF2F7; padding: 14px; border-radius: 4px; overflow-x: auto; font-size: 13.5px; }
+    .box { background: #FFFFFF; border: 1px solid #D2D8DE; border-left: 4px solid #0B5CAD; padding: 16px 18px; margin: 20px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <p style="font-family:monospace;font-size:12px;color:#0B5CAD;margin:0 0 8px;">OPEN REFERENCE // MIT LICENSE // CUSTOM-AI-AGENT-BLUEPRINT</p>
+    <h1>Open AI Agent Architecture Specifications &amp; Guardrail Reference</h1>
+    <p>Deterministic architectural thresholds, Model Context Protocol (MCP) tool permission boundaries, evaluation gate baselines, and private hosting patterns for B2B operations. Maintained alongside the interactive browser workbench at <a href="https://customaiagentdevelopment.com/">Custom AI Agent Development</a>.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Agent Topology Selection Thresholds</h2>
+      <p>Adding extra autonomous agents introduces hop latency and coordination failure modes. Select the smallest topology that isolates untrusted input parsing from privileged writes:</p>
+      <table>
+        <thead>
+          <tr><th>Topology Pattern</th><th>When to Use</th><th>Core Failure Safeguard</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Single Tool-Calling Agent</strong></td>
+            <td>1 to 2 connected APIs with linear exception handling</td>
+            <td>Deterministic schema parser + max 6 to 10 tool calls per run</td>
+          </tr>
+          <tr>
+            <td><strong>Supervised Multi-Agent Graph</strong></td>
+            <td>3+ systems (ERP, EDI, SQL, CRM) needing isolated extraction vs write roles</td>
+            <td>Zero-write intake parser + idempotent draft staging worker (<a href="https://customaiagentdevelopment.com/multi-agent-orchestration/">Multi-Agent Orchestration Guide</a>)</td>
+          </tr>
+          <tr>
+            <td><strong>Event-Driven Worker Pool + Verifier</strong></td>
+            <td>Live SIP voice dispatch, high-volume queues, or regulated finance/clinical writes</td>
+            <td>Durable state queue, independent policy verifier, dead-letter alerts (<a href="https://customaiagentdevelopment.com/ai-voice-and-phone-agents/">Voice &amp; Phone Agents Spec</a>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. Scoped MCP Tool &amp; Guardrail Baseline</h2>
+      <p>Production systems never hand raw ERP admin credentials to a language model. Every external mutation passes through narrow <a href="https://customaiagentdevelopment.com/erp-crm-mcp-agent-integration/">ERP, CRM, and MCP tool servers</a> enforcing typed JSON schemas, role-based read vs draft scopes, and deterministic idempotency keys.</p>
+      <ul>
+        <li><strong>Golden Regression Gate:</strong> Require &gt;=95% pass rate across 50 to 100+ anonymised historical cases before enabling live draft writes (<a href="https://customaiagentdevelopment.com/agent-evals-guardrails-observability/">Evals &amp; Guardrails Spec</a>).</li>
+        <li><strong>Private Data Boundaries:</strong> Deploy inside a single-tenant client AWS, GCP, or Azure VPC or a <a href="https://customaiagentdevelopment.com/dedicated-private-agent-hosting/">Dedicated 24/7 Private Agent VM Hub</a> with zero-retention commercial model routing.</li>
+        <li><strong>Ownership &amp; Portability:</strong> Use the <a href="https://customaiagentdevelopment.com/build-vs-buy-ai-agents/">Build vs Buy AI Agents Scorecard</a> to decide when native SaaS rules beat custom engineering.</li>
+      </ul>
+    </section>
+
+    <section class="box">
+      <h3>Interactive Blueprint Builder &amp; Live Zero-Auth MCP Endpoint</h3>
+      <p>Generate a tailored topology, guardrail checklist, and local PDF/DOCX spec via the <a href="https://customaiagentdevelopment.com/custom-ai-agent-roi-and-scope-calculator/">Custom AI Agent ROI &amp; Scope Calculator</a>, or call the public deterministic <a href="https://customaiagentdevelopment.com/mcp-agent-spec-api/">Streamable HTTP MCP server</a> directly:</p>
+      <pre>curl -s https://customaiagentdevelopment.com/api/mcp \
+  -H "Content-Type: application/json" \
+  -H "MCP-Protocol-Version: 2025-11-25" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'</pre>
+    </section>
+  </main>
+</body>
+</html>

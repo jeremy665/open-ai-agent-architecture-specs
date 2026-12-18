@@ -1,0 +1,6 @@
+site_name: Open AI Agent Architecture Specifications
+site_description: Deterministic B2B multi-agent topology thresholds, MCP tool boundaries, eval gates, and dedicated private hosting specs.
+docs_dir: rtd-docs
+nav:
+  - Architecture Reference: index.md
+  - Guardrails & Evals Baseline: guardrails.md

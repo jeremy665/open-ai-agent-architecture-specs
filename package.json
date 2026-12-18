@@ -1,0 +1,46 @@
+{
+  "name": "custom-ai-agent-blueprint",
+  "version": "1.0.0",
+  "description": "Deterministic B2B custom AI agent topology selector, guardrail posture evaluator, MCP integration planner, and build-vs-buy scorecard. Zero paid APIs.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "custom-ai-agent-blueprint": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "keywords": [
+    "ai-agents",
+    "custom-ai-agent",
+    "multi-agent",
+    "mcp",
+    "model-context-protocol",
+    "guardrails",
+    "agent-evals",
+    "workflow-orchestration",
+    "b2b-automation"
+  ],
+  "homepage": "https://customaiagentdevelopment.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/open-ai-agent-architecture-specs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/open-ai-agent-architecture-specs/issues"
+  },
+  "author": "Custom AI Agent Development <josh@customaiagentdevelopment.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "index.js",
+    "bin/cli.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
