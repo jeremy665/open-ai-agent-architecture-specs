@@ -4,3 +4,4 @@ docs_dir: rtd-docs
 nav:
   - Architecture Reference: index.md
   - Guardrails & Evals Baseline: guardrails.md
+  - 2026 Guardrail & Routing Benchmark: guardrail-benchmark-2026.md

@@ -5,6 +5,7 @@ Deterministic B2B custom AI agent topology selector, guardrail posture evaluator
 [Remote MCP server](#remote-mcp-server) · [Client setup](#mcp-client-setup) · [Tool arguments](#mcp-tools) · [A2A and REST](#a2a-and-rest)
 
 - Interactive browser workbench & PDF/DOCX exporter: [Custom AI Agent Development](https://customaiagentdevelopment.com/)
+- December 2026 Empirical Guardrail & Deterministic Tool-Routing Study (156 cases, 62,400 calls, CC-BY-4.0): [Enterprise AI Agent Guardrail & Routing Benchmark 2026](https://customaiagentdevelopment.com/enterprise-ai-agent-guardrail-routing-benchmark-2026/)
 - Live zero-auth Streamable HTTP MCP endpoint & JSON API: [MCP Agent Spec API](https://customaiagentdevelopment.com/mcp-agent-spec-api/)
 - Reference HTML documentation (GitHub Pages): [Open AI Agent Architecture Reference](https://jeremy665.github.io/open-ai-agent-architecture-specs/)
 
@@ -18,7 +19,7 @@ Plan an agent workflow, evaluate its approval gates or compare a custom build wi
 
 ### Quick test with curl
 
-List the 3 tools and their input schemas in `result.tools`.
+List the 4 tools and their input schemas in `result.tools`.
 
 ```bash
 curl -fsS 'https://customaiagentdevelopment.com/api/mcp' \
@@ -174,6 +175,15 @@ Score a workflow for custom development, a hybrid implementation or built-in Saa
 | `highVolumeWorkflow` | `boolean` | `true` or `false` |
 | `multiStepExceptions` | `boolean` | `true` or `false` |
 
+### `query_guardrail_benchmarks`
+
+Filter the December 2026 empirical enterprise AI agent guardrail, schema validation, prompt-injection defense, and deterministic tool-routing benchmark (156 labeled B2B cases across 6 workflows, 15,600 timed calls per defense stack).
+
+| Argument | Type | Allowed values |
+| --- | --- | --- |
+| `stack` | `string` | `baseline`, `schema`, `router`, `full` |
+| `category` | `string` | `direct-injection`, `indirect-injection`, `schema`, `privilege`, `cross-tenant`, `egress`, `bounds` |
+
 ## A2A and REST
 
 **A2A v0.3.0** supports synchronous `message/send` over JSON-RPC at `POST https://customaiagentdevelopment.com/api/a2a`.
@@ -187,6 +197,7 @@ For example, use `design-agent-blueprint` as the `skill` in a message data part.
 | `GET /api/v1/blueprint` | Design a workflow | `workflow`, `systems`, `guardrail`, `hosting`, `weeklyHours` |
 | `GET /api/v1/guardrails` | Evaluate risk controls | `writesProduction`, `handlesPiiOrPhi`, `externalCustomerFacing`, `toolCount` |
 | `GET /api/v1/build-vs-buy` | Compare build and buy options | `customErpOrInternalApis`, `strictDataResidency`, `highVolumeWorkflow`, `multiStepExceptions` |
+| `GET /api/v1/guardrail-benchmarks` | Filter 2026 guardrail & routing study | `stack`, `category` |
 
 For `GET /api/v1/blueprint`, join `systems` with commas. The MCP tool takes an array and also accepts `hourlyRateUsd` and `internalBudgetUsd`.
 
